@@ -1,7 +1,7 @@
 {
   "state": "LAKSHADWEEP",
   "district": "LAKSHADWEEP",
-  "row_count": 161,
+  "row_count": 162,
   "rows": [
     {
       "date": "2026-06-01",
@@ -2900,6 +2900,24 @@
       "period_departure_pct": -26.0,
       "period_category": "D",
       "scraped_at": "2026-11-27T16:17:22"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "LAKSHADWEEP",
+      "state": "LAKSHADWEEP",
+      "district": "LAKSHADWEEP",
+      "day_actual_mm": 1.1,
+      "day_normal_mm": 3.8,
+      "day_departure_pct": -71.0,
+      "day_category": "LD",
+      "period_actual_mm": 198.7,
+      "period_normal_mm": 270.2,
+      "period_departure_pct": -26.0,
+      "period_category": "D",
+      "scraped_at": "2026-11-28T15:10:43"
     }
   ]
 }

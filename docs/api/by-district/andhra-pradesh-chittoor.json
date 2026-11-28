@@ -1,7 +1,7 @@
 {
   "state": "ANDHRA PRADESH",
   "district": "CHITTOOR",
-  "row_count": 217,
+  "row_count": 218,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3908,6 +3908,24 @@
       "period_departure_pct": -4.0,
       "period_category": "N",
       "scraped_at": "2026-11-27T16:17:22"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "RAYALASEEMA",
+      "state": "ANDHRA PRADESH",
+      "district": "CHITTOOR",
+      "day_actual_mm": 0.6,
+      "day_normal_mm": 3.3,
+      "day_departure_pct": -81.0,
+      "day_category": "LD",
+      "period_actual_mm": 257.8,
+      "period_normal_mm": 271.5,
+      "period_departure_pct": -5.0,
+      "period_category": "N",
+      "scraped_at": "2026-11-28T15:10:43"
     }
   ]
 }

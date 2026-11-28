@@ -1,7 +1,7 @@
 {
   "state": "KERALA",
   "district": "KANNUR",
-  "row_count": 207,
+  "row_count": 208,
   "rows": [
     {
       "date": "2026-06-01",
@@ -3728,6 +3728,24 @@
       "period_departure_pct": -21.0,
       "period_category": "D",
       "scraped_at": "2026-11-27T16:17:22"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "KERALA & MAHE",
+      "state": "KERALA",
+      "district": "KANNUR",
+      "day_actual_mm": 14.1,
+      "day_normal_mm": 0.4,
+      "day_departure_pct": 3425.0,
+      "day_category": "LE",
+      "period_actual_mm": 303.6,
+      "period_normal_mm": 367.1,
+      "period_departure_pct": -17.0,
+      "period_category": "N",
+      "scraped_at": "2026-11-28T15:10:43"
     }
   ]
 }

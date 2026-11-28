@@ -1,7 +1,7 @@
 {
   "state": "TAMILNADU",
   "district": "VILLUPURAM",
-  "row_count": 247,
+  "row_count": 248,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4448,6 +4448,24 @@
       "period_departure_pct": -28.0,
       "period_category": "D",
       "scraped_at": "2026-11-27T16:17:22"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "TAMILNADU",
+      "district": "VILLUPURAM",
+      "day_actual_mm": 2.8,
+      "day_normal_mm": 5.5,
+      "day_departure_pct": -49.0,
+      "day_category": "D",
+      "period_actual_mm": 282.0,
+      "period_normal_mm": 394.4,
+      "period_departure_pct": -29.0,
+      "period_category": "D",
+      "scraped_at": "2026-11-28T15:10:43"
     }
   ]
 }

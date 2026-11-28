@@ -1,7 +1,7 @@
 {
   "state": "TAMILNADU",
   "district": "CUDDALORE",
-  "row_count": 247,
+  "row_count": 248,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4448,6 +4448,24 @@
       "period_departure_pct": -40.0,
       "period_category": "D",
       "scraped_at": "2026-11-27T16:17:22"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "TAMILNADU",
+      "district": "CUDDALORE",
+      "day_actual_mm": 1.9,
+      "day_normal_mm": 6.8,
+      "day_departure_pct": -72.0,
+      "day_category": "LD",
+      "period_actual_mm": 297.7,
+      "period_normal_mm": 504.0,
+      "period_departure_pct": -41.0,
+      "period_category": "D",
+      "scraped_at": "2026-11-28T15:10:43"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "state": "GOA",
-  "row_count": 494,
+  "row_count": 496,
   "districts": [
     "NORTH GOA",
     "SOUTH GOA"
@@ -8897,6 +8897,42 @@
       "period_departure_pct": -66.0,
       "period_category": "LD",
       "scraped_at": "2026-11-27T16:17:22"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "KONKAN & GOA",
+      "state": "GOA",
+      "district": "NORTH GOA",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 52.7,
+      "period_normal_mm": 194.1,
+      "period_departure_pct": -73.0,
+      "period_category": "LD",
+      "scraped_at": "2026-11-28T15:10:43"
+    },
+    {
+      "date": "2026-11-28",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-28",
+      "level": "district",
+      "subdivision": "KONKAN & GOA",
+      "state": "GOA",
+      "district": "SOUTH GOA",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.2,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 65.0,
+      "period_normal_mm": 192.3,
+      "period_departure_pct": -66.0,
+      "period_category": "LD",
+      "scraped_at": "2026-11-28T15:10:43"
     }
   ]
 }
