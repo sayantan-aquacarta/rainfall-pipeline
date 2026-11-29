@@ -1,6 +1,6 @@
 {
   "state": "PUDUCHERRY (UT)",
-  "row_count": 915,
+  "row_count": 918,
   "districts": [
     "KARAIKAL",
     "MAHE",
@@ -16477,6 +16477,60 @@
       "period_departure_pct": -47.0,
       "period_category": "D",
       "scraped_at": "2026-11-28T15:10:43"
+    },
+    {
+      "date": "2026-11-29",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-29",
+      "level": "district",
+      "subdivision": "COASTAL A. P. & YANAM",
+      "state": "PUDUCHERRY (UT)",
+      "district": "YANAM",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 1.4,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 509.0,
+      "period_normal_mm": 437.8,
+      "period_departure_pct": 16.0,
+      "period_category": "N",
+      "scraped_at": "2026-11-29T15:13:28"
+    },
+    {
+      "date": "2026-11-29",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-29",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "PUDUCHERRY (UT)",
+      "district": "KARAIKAL",
+      "day_actual_mm": 10.5,
+      "day_normal_mm": 9.8,
+      "day_departure_pct": 7.0,
+      "day_category": "N",
+      "period_actual_mm": 598.8,
+      "period_normal_mm": 724.6,
+      "period_departure_pct": -17.0,
+      "period_category": "N",
+      "scraped_at": "2026-11-29T15:13:28"
+    },
+    {
+      "date": "2026-11-29",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-29",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "PUDUCHERRY (UT)",
+      "district": "PUDUCHERRY",
+      "day_actual_mm": 0.3,
+      "day_normal_mm": 4.8,
+      "day_departure_pct": -95.0,
+      "day_category": "LD",
+      "period_actual_mm": 327.0,
+      "period_normal_mm": 620.0,
+      "period_departure_pct": -47.0,
+      "period_category": "D",
+      "scraped_at": "2026-11-29T15:13:28"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": "TAMILNADU",
   "district": "THIRUCHIRAPALLI",
-  "row_count": 208,
+  "row_count": 209,
   "rows": [
     {
       "date": "2026-06-01",
@@ -3746,6 +3746,24 @@
       "period_departure_pct": -12.0,
       "period_category": "N",
       "scraped_at": "2026-11-28T15:10:43"
+    },
+    {
+      "date": "2026-11-29",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-29",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "TAMILNADU",
+      "district": "THIRUCHIRAPALLI",
+      "day_actual_mm": 0.7,
+      "day_normal_mm": 4.4,
+      "day_departure_pct": -84.0,
+      "day_category": "LD",
+      "period_actual_mm": 259.2,
+      "period_normal_mm": 297.4,
+      "period_departure_pct": -13.0,
+      "period_category": "N",
+      "scraped_at": "2026-11-29T15:13:28"
     }
   ]
 }
