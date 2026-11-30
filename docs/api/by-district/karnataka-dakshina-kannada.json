@@ -1,7 +1,7 @@
 {
   "state": "KARNATAKA",
   "district": "DAKSHINA KANNADA",
-  "row_count": 203,
+  "row_count": 204,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3656,6 +3656,24 @@
       "period_departure_pct": -14.0,
       "period_category": "N",
       "scraped_at": "2026-11-29T15:13:28"
+    },
+    {
+      "date": "2026-11-30",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-30",
+      "level": "district",
+      "subdivision": "COASTAL KARNATAKA",
+      "state": "KARNATAKA",
+      "district": "DAKSHINA KANNADA",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.3,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 315.6,
+      "period_normal_mm": 365.5,
+      "period_departure_pct": -14.0,
+      "period_category": "N",
+      "scraped_at": "2026-11-30T18:35:04"
     }
   ]
 }

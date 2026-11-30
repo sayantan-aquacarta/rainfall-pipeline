@@ -1,7 +1,7 @@
 {
   "state": "KARNATAKA",
   "district": "BENGALURU RURAL",
-  "row_count": 245,
+  "row_count": 246,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4412,6 +4412,24 @@
       "period_departure_pct": -30.0,
       "period_category": "D",
       "scraped_at": "2026-11-29T15:13:28"
+    },
+    {
+      "date": "2026-11-30",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-30",
+      "level": "district",
+      "subdivision": "S. I. KARNATAKA",
+      "state": "KARNATAKA",
+      "district": "BENGALURU RURAL",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.2,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 139.2,
+      "period_normal_mm": 199.7,
+      "period_departure_pct": -30.0,
+      "period_category": "D",
+      "scraped_at": "2026-11-30T18:35:04"
     }
   ]
 }

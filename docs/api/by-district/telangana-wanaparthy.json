@@ -1,7 +1,7 @@
 {
   "state": "TELANGANA",
   "district": "WANAPARTHY",
-  "row_count": 203,
+  "row_count": 204,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3656,6 +3656,24 @@
       "period_departure_pct": -82.0,
       "period_category": "LD",
       "scraped_at": "2026-11-29T15:13:28"
+    },
+    {
+      "date": "2026-11-30",
+      "period_start": "2026-10-01",
+      "period_end": "2026-11-30",
+      "level": "district",
+      "subdivision": "TELANGANA",
+      "state": "TELANGANA",
+      "district": "WANAPARTHY",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 21.5,
+      "period_normal_mm": 122.3,
+      "period_departure_pct": -82.0,
+      "period_category": "LD",
+      "scraped_at": "2026-11-30T18:35:04"
     }
   ]
 }
