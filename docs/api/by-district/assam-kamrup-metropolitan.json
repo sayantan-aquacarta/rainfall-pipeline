@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "KAMRUP METROPOLITAN",
-  "row_count": 210,
+  "row_count": 211,
   "rows": [
     {
       "date": "2026-06-01",
@@ -3782,6 +3782,24 @@
       "period_departure_pct": -71.0,
       "period_category": "LD",
       "scraped_at": "2026-11-30T18:35:04"
+    },
+    {
+      "date": "2026-12-01",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-01",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "KAMRUP METROPOLITAN",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.2,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 34.4,
+      "period_normal_mm": 118.0,
+      "period_departure_pct": -71.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-02T01:27:37"
     }
   ]
 }

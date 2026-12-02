@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "SAMBA",
-  "row_count": 227,
+  "row_count": 228,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4088,6 +4088,24 @@
       "period_departure_pct": 518.0,
       "period_category": "LE",
       "scraped_at": "2026-11-30T18:35:04"
+    },
+    {
+      "date": "2026-12-01",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-01",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "SAMBA",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 114.0,
+      "period_normal_mm": 18.1,
+      "period_departure_pct": 517.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-02T01:27:37"
     }
   ]
 }

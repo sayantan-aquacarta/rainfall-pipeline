@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "DARRANG",
-  "row_count": 248,
+  "row_count": 249,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4466,6 +4466,24 @@
       "period_departure_pct": -87.0,
       "period_category": "LD",
       "scraped_at": "2026-11-30T18:35:04"
+    },
+    {
+      "date": "2026-12-01",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-01",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "DARRANG",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.9,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 17.2,
+      "period_normal_mm": 132.7,
+      "period_departure_pct": -87.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-02T01:27:37"
     }
   ]
 }
