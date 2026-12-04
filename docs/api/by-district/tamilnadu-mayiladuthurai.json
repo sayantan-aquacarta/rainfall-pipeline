@@ -1,7 +1,7 @@
 {
   "state": "TAMILNADU",
   "district": "MAYILADUTHURAI",
-  "row_count": 252,
+  "row_count": 253,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4538,6 +4538,24 @@
       "period_departure_pct": -43.0,
       "period_category": "D",
       "scraped_at": "2026-12-03T06:27:33"
+    },
+    {
+      "date": "2026-12-04",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-04",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "TAMILNADU",
+      "district": "MAYILADUTHURAI",
+      "day_actual_mm": 6.8,
+      "day_normal_mm": 16.1,
+      "day_departure_pct": -58.0,
+      "day_category": "D",
+      "period_actual_mm": 383.3,
+      "period_normal_mm": 689.5,
+      "period_departure_pct": -44.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-04T14:27:22"
     }
   ]
 }
