@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "BARAMULA",
-  "row_count": 253,
+  "row_count": 254,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4556,6 +4556,24 @@
       "period_departure_pct": 32.0,
       "period_category": "E",
       "scraped_at": "2026-12-04T14:27:22"
+    },
+    {
+      "date": "2026-12-05",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-05",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "BARAMULA",
+      "day_actual_mm": 21.3,
+      "day_normal_mm": 0.9,
+      "day_departure_pct": 2263.0,
+      "day_category": "LE",
+      "period_actual_mm": 117.9,
+      "period_normal_mm": 73.9,
+      "period_departure_pct": 60.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-05T15:18:02"
     }
   ]
 }
