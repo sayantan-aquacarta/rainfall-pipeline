@@ -1,7 +1,7 @@
 {
   "state": "TAMILNADU",
   "district": "THOOTHUKUDI",
-  "row_count": 214,
+  "row_count": 215,
   "rows": [
     {
       "date": "2026-06-01",
@@ -3854,6 +3854,24 @@
       "period_departure_pct": -13.0,
       "period_category": "N",
       "scraped_at": "2026-12-05T15:18:02"
+    },
+    {
+      "date": "2026-12-06",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-06",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "TAMILNADU",
+      "district": "THOOTHUKUDI",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 3.0,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 327.0,
+      "period_normal_mm": 378.5,
+      "period_departure_pct": -14.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-06T15:20:58"
     }
   ]
 }

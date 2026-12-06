@@ -1,7 +1,7 @@
 {
   "state": "TELANGANA",
   "district": "M. MALKAJGIRI",
-  "row_count": 208,
+  "row_count": 209,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3746,6 +3746,24 @@
       "period_departure_pct": -54.0,
       "period_category": "D",
       "scraped_at": "2026-12-05T15:18:02"
+    },
+    {
+      "date": "2026-12-06",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-06",
+      "level": "district",
+      "subdivision": "TELANGANA",
+      "state": "TELANGANA",
+      "district": "M. MALKAJGIRI",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.7,
+      "day_departure_pct": -96.0,
+      "day_category": "LD",
+      "period_actual_mm": 57.4,
+      "period_normal_mm": 126.4,
+      "period_departure_pct": -55.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-06T15:20:58"
     }
   ]
 }

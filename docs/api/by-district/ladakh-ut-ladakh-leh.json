@@ -1,7 +1,7 @@
 {
   "state": "LADAKH (UT)",
   "district": "LADAKH (LEH)",
-  "row_count": 252,
+  "row_count": 253,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4538,6 +4538,24 @@
       "period_departure_pct": -63.0,
       "period_category": "LD",
       "scraped_at": "2026-12-05T15:18:02"
+    },
+    {
+      "date": "2026-12-06",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-06",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "LADAKH (UT)",
+      "district": "LADAKH (LEH)",
+      "day_actual_mm": 1.5,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 15233.0,
+      "day_category": "LE",
+      "period_actual_mm": 3.7,
+      "period_normal_mm": 5.5,
+      "period_departure_pct": -37.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-06T15:20:58"
     }
   ]
 }

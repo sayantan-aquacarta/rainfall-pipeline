@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "JORHAT",
-  "row_count": 253,
+  "row_count": 254,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4556,6 +4556,24 @@
       "period_departure_pct": -27.0,
       "period_category": "D",
       "scraped_at": "2026-12-05T15:18:02"
+    },
+    {
+      "date": "2026-12-06",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-06",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "JORHAT",
+      "day_actual_mm": 0.5,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": 400.0,
+      "day_category": "LE",
+      "period_actual_mm": 92.5,
+      "period_normal_mm": 125.6,
+      "period_departure_pct": -26.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-06T15:20:58"
     }
   ]
 }

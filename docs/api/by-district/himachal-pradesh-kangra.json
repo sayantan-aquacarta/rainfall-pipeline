@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "KANGRA",
-  "row_count": 207,
+  "row_count": 208,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3728,6 +3728,24 @@
       "period_departure_pct": 40.0,
       "period_category": "E",
       "scraped_at": "2026-12-05T15:18:02"
+    },
+    {
+      "date": "2026-12-06",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-06",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "KANGRA",
+      "day_actual_mm": 1.7,
+      "day_normal_mm": 0.3,
+      "day_departure_pct": 452.0,
+      "day_category": "LE",
+      "period_actual_mm": 61.6,
+      "period_normal_mm": 43.2,
+      "period_departure_pct": 43.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-06T15:20:58"
     }
   ]
 }

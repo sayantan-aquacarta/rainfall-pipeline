@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "MANDI",
-  "row_count": 208,
+  "row_count": 209,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3746,6 +3746,24 @@
       "period_departure_pct": -38.0,
       "period_category": "D",
       "scraped_at": "2026-12-05T15:18:02"
+    },
+    {
+      "date": "2026-12-06",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-06",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "MANDI",
+      "day_actual_mm": 4.4,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": 4280.0,
+      "day_category": "LE",
+      "period_actual_mm": 25.4,
+      "period_normal_mm": 34.0,
+      "period_departure_pct": -26.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-06T15:20:58"
     }
   ]
 }
