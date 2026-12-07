@@ -1,7 +1,7 @@
 {
   "state": "ARUNACHAL PRADESH",
   "district": "WEST SIANG",
-  "row_count": 208,
+  "row_count": 209,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3746,6 +3746,24 @@
       "period_departure_pct": -83.0,
       "period_category": "LD",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ARUNACHAL PRADESH",
+      "state": "ARUNACHAL PRADESH",
+      "district": "WEST SIANG",
+      "day_actual_mm": 22.4,
+      "day_normal_mm": 1.2,
+      "day_departure_pct": 1767.0,
+      "day_category": "LE",
+      "period_actual_mm": 59.6,
+      "period_normal_mm": 215.0,
+      "period_departure_pct": -72.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }

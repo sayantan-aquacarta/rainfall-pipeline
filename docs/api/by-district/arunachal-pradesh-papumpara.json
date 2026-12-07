@@ -1,7 +1,7 @@
 {
   "state": "ARUNACHAL PRADESH",
   "district": "PAPUMPARA",
-  "row_count": 207,
+  "row_count": 208,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3728,6 +3728,24 @@
       "period_departure_pct": -29.0,
       "period_category": "D",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ARUNACHAL PRADESH",
+      "state": "ARUNACHAL PRADESH",
+      "district": "PAPUMPARA",
+      "day_actual_mm": 13.3,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 132900.0,
+      "day_category": "LE",
+      "period_actual_mm": 143.0,
+      "period_normal_mm": 183.4,
+      "period_departure_pct": -22.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }

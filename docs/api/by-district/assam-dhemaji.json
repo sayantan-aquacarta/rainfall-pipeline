@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "DHEMAJI",
-  "row_count": 243,
+  "row_count": 244,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4376,6 +4376,24 @@
       "period_departure_pct": -60.0,
       "period_category": "LD",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "DHEMAJI",
+      "day_actual_mm": 14.2,
+      "day_normal_mm": 0.6,
+      "day_departure_pct": 2267.0,
+      "day_category": "LE",
+      "period_actual_mm": 80.1,
+      "period_normal_mm": 165.2,
+      "period_departure_pct": -52.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }

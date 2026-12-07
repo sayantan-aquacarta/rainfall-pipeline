@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T15:21:14.633783+00:00",
-  "reference_date": "2026-12-06",
+  "generated_at": "2026-12-07T18:40:32.413327+00:00",
+  "reference_date": "2026-12-07",
   "is_stale": false,
   "staleness_days": 0,
-  "latest_available_date": "2026-12-06",
+  "latest_available_date": "2026-12-07",
   "method": "Parameterised gamma (CV=0.32); upgrades to fitted when ≥10 obs",
   "reference": "McKee et al. (1993); WMO-No. 1090 (2012)",
   "cat_colors": {
@@ -31,7 +31,7 @@
     {
       "subdivision": "MADHYA MAHARASHTRA",
       "period_actual_mm": 7.9,
-      "period_normal_mm": 100.4,
+      "period_normal_mm": 100.6,
       "pct_normal": 7.9,
       "spi": -4.753,
       "spi_category": "D4",
@@ -41,7 +41,7 @@
     {
       "subdivision": "MARATHWADA",
       "period_actual_mm": 0.5,
-      "period_normal_mm": 93.6,
+      "period_normal_mm": 93.8,
       "pct_normal": 0.5,
       "spi": -4.753,
       "spi_category": "D4",
@@ -71,9 +71,9 @@
     {
       "subdivision": "WEST MADHYA PRADESH",
       "period_actual_mm": 5.2,
-      "period_normal_mm": 41.4,
-      "pct_normal": 12.6,
-      "spi": -4.724,
+      "period_normal_mm": 41.9,
+      "pct_normal": 12.4,
+      "spi": -4.745,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "LD"
@@ -81,9 +81,9 @@
     {
       "subdivision": "N. I. KARNATAKA",
       "period_actual_mm": 18.9,
-      "period_normal_mm": 127.5,
+      "period_normal_mm": 127.7,
       "pct_normal": 14.8,
-      "spi": -4.426,
+      "spi": -4.429,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "LD"
@@ -91,29 +91,19 @@
     {
       "subdivision": "KONKAN & GOA",
       "period_actual_mm": 25.9,
-      "period_normal_mm": 138.1,
-      "pct_normal": 18.8,
-      "spi": -3.984,
-      "spi_category": "D4",
-      "spi_category_name": "Exceptional Drought",
-      "imd_category": "LD"
-    },
-    {
-      "subdivision": "ARUNACHAL PRADESH",
-      "period_actual_mm": 60.2,
-      "period_normal_mm": 216.0,
-      "pct_normal": 27.9,
-      "spi": -3.181,
+      "period_normal_mm": 138.2,
+      "pct_normal": 18.7,
+      "spi": -3.986,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "LD"
     },
     {
       "subdivision": "TELANGANA",
-      "period_actual_mm": 34.1,
-      "period_normal_mm": 119.7,
+      "period_actual_mm": 34.2,
+      "period_normal_mm": 119.8,
       "pct_normal": 28.5,
-      "spi": -3.134,
+      "spi": -3.13,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "LD"
@@ -121,9 +111,19 @@
     {
       "subdivision": "EAST MADHYA PRADESH",
       "period_actual_mm": 15.0,
-      "period_normal_mm": 49.3,
-      "pct_normal": 30.4,
-      "spi": -2.992,
+      "period_normal_mm": 49.5,
+      "pct_normal": 30.3,
+      "spi": -3.0,
+      "spi_category": "D4",
+      "spi_category_name": "Exceptional Drought",
+      "imd_category": "LD"
+    },
+    {
+      "subdivision": "ARUNACHAL PRADESH",
+      "period_actual_mm": 68.0,
+      "period_normal_mm": 216.9,
+      "pct_normal": 31.4,
+      "spi": -2.926,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "LD"
@@ -131,29 +131,29 @@
     {
       "subdivision": "WEST RAJASTHAN",
       "period_actual_mm": 4.0,
-      "period_normal_mm": 10.7,
-      "pct_normal": 37.4,
-      "spi": -2.53,
+      "period_normal_mm": 10.9,
+      "pct_normal": 36.7,
+      "spi": -2.572,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "LD"
     },
     {
       "subdivision": "ASSAM & MEGHALAYA",
-      "period_actual_mm": 75.9,
-      "period_normal_mm": 181.1,
-      "pct_normal": 41.9,
-      "spi": -2.261,
+      "period_actual_mm": 77.1,
+      "period_normal_mm": 181.2,
+      "pct_normal": 42.5,
+      "spi": -2.225,
       "spi_category": "D4",
       "spi_category_name": "Exceptional Drought",
       "imd_category": "D"
     },
     {
       "subdivision": "SHWB & SIKKIM",
-      "period_actual_mm": 76.3,
-      "period_normal_mm": 159.0,
-      "pct_normal": 48.0,
-      "spi": -1.932,
+      "period_actual_mm": 77.3,
+      "period_normal_mm": 159.1,
+      "pct_normal": 48.6,
+      "spi": -1.902,
       "spi_category": "D3",
       "spi_category_name": "Extreme Drought",
       "imd_category": "D"
@@ -161,9 +161,9 @@
     {
       "subdivision": "EAST RAJASTHAN",
       "period_actual_mm": 11.3,
-      "period_normal_mm": 22.9,
-      "pct_normal": 49.3,
-      "spi": -1.863,
+      "period_normal_mm": 23.0,
+      "pct_normal": 49.1,
+      "spi": -1.874,
       "spi_category": "D3",
       "spi_category_name": "Extreme Drought",
       "imd_category": "D"
@@ -171,9 +171,9 @@
     {
       "subdivision": "RAYALASEEMA",
       "period_actual_mm": 126.1,
-      "period_normal_mm": 220.8,
-      "pct_normal": 57.1,
-      "spi": -1.49,
+      "period_normal_mm": 222.2,
+      "pct_normal": 56.8,
+      "spi": -1.506,
       "spi_category": "D2",
       "spi_category_name": "Severe Drought",
       "imd_category": "D"
@@ -181,9 +181,9 @@
     {
       "subdivision": "S. I. KARNATAKA",
       "period_actual_mm": 124.3,
-      "period_normal_mm": 190.8,
-      "pct_normal": 65.1,
-      "spi": -1.14,
+      "period_normal_mm": 191.3,
+      "pct_normal": 65.0,
+      "spi": -1.147,
       "spi_category": "D1",
       "spi_category_name": "Moderate Drought",
       "imd_category": "D"
@@ -201,9 +201,9 @@
     {
       "subdivision": "COASTAL KARNATAKA",
       "period_actual_mm": 177.4,
-      "period_normal_mm": 256.2,
-      "pct_normal": 69.2,
-      "spi": -0.972,
+      "period_normal_mm": 257.2,
+      "pct_normal": 69.0,
+      "spi": -0.983,
       "spi_category": "D1",
       "spi_category_name": "Moderate Drought",
       "imd_category": "D"
@@ -211,9 +211,9 @@
     {
       "subdivision": "LAKSHADWEEP",
       "period_actual_mm": 206.9,
-      "period_normal_mm": 290.9,
-      "pct_normal": 71.1,
-      "spi": -0.898,
+      "period_normal_mm": 292.1,
+      "pct_normal": 70.8,
+      "spi": -0.909,
       "spi_category": "D1",
       "spi_category_name": "Moderate Drought",
       "imd_category": "D"
@@ -221,9 +221,9 @@
     {
       "subdivision": "KERALA & MAHE",
       "period_actual_mm": 350.5,
-      "period_normal_mm": 469.0,
-      "pct_normal": 74.7,
-      "spi": -0.759,
+      "period_normal_mm": 470.8,
+      "pct_normal": 74.4,
+      "spi": -0.77,
       "spi_category": "D0",
       "spi_category_name": "Abnormally Dry",
       "imd_category": "D"
@@ -231,29 +231,29 @@
     {
       "subdivision": "TAMIL. PUDU.& KARAIKAL",
       "period_actual_mm": 308.9,
-      "period_normal_mm": 381.0,
-      "pct_normal": 81.1,
-      "spi": -0.525,
+      "period_normal_mm": 384.8,
+      "pct_normal": 80.3,
+      "spi": -0.554,
       "spi_category": "D0",
       "spi_category_name": "Abnormally Dry",
-      "imd_category": "N"
+      "imd_category": "D"
     },
     {
-      "subdivision": "HIMACHAL PRADESH",
-      "period_actual_mm": 45.0,
-      "period_normal_mm": 47.1,
-      "pct_normal": 95.5,
-      "spi": -0.034,
+      "subdivision": "COASTAL A. P. & YANAM",
+      "period_actual_mm": 290.8,
+      "period_normal_mm": 305.8,
+      "pct_normal": 95.1,
+      "spi": -0.049,
       "spi_category": "NN",
       "spi_category_name": "Near Normal",
       "imd_category": "N"
     },
     {
-      "subdivision": "COASTAL A. P. & YANAM",
-      "period_actual_mm": 290.8,
-      "period_normal_mm": 303.5,
-      "pct_normal": 95.8,
-      "spi": -0.025,
+      "subdivision": "HIMACHAL PRADESH",
+      "period_actual_mm": 45.4,
+      "period_normal_mm": 47.3,
+      "pct_normal": 96.0,
+      "spi": -0.02,
       "spi_category": "NN",
       "spi_category_name": "Near Normal",
       "imd_category": "N"
@@ -261,9 +261,9 @@
     {
       "subdivision": "EAST UTTAR PRADESH",
       "period_actual_mm": 36.3,
-      "period_normal_mm": 37.2,
-      "pct_normal": 97.6,
-      "spi": 0.031,
+      "period_normal_mm": 37.3,
+      "pct_normal": 97.3,
+      "spi": 0.023,
       "spi_category": "NN",
       "spi_category_name": "Near Normal",
       "imd_category": "N"
@@ -279,31 +279,21 @@
       "imd_category": "N"
     },
     {
+      "subdivision": "A & N ISLAND",
+      "period_actual_mm": 616.0,
+      "period_normal_mm": 567.5,
+      "pct_normal": 108.5,
+      "spi": 0.366,
+      "spi_category": "NN",
+      "spi_category_name": "Near Normal",
+      "imd_category": "N"
+    },
+    {
       "subdivision": "CHHATTISGARH",
       "period_actual_mm": 77.7,
-      "period_normal_mm": 71.1,
-      "pct_normal": 109.3,
-      "spi": 0.388,
-      "spi_category": "NN",
-      "spi_category_name": "Near Normal",
-      "imd_category": "N"
-    },
-    {
-      "subdivision": "A & N ISLAND",
-      "period_actual_mm": 615.0,
-      "period_normal_mm": 560.8,
-      "pct_normal": 109.7,
-      "spi": 0.399,
-      "spi_category": "NN",
-      "spi_category_name": "Near Normal",
-      "imd_category": "N"
-    },
-    {
-      "subdivision": "J & K AND LADAKH",
-      "period_actual_mm": 79.8,
-      "period_normal_mm": 71.9,
-      "pct_normal": 111.0,
-      "spi": 0.438,
+      "period_normal_mm": 71.3,
+      "pct_normal": 109.0,
+      "spi": 0.379,
       "spi_category": "NN",
       "spi_category_name": "Near Normal",
       "imd_category": "N"
@@ -311,9 +301,19 @@
     {
       "subdivision": "GANGETIC WEST BENGAL",
       "period_actual_mm": 175.8,
-      "period_normal_mm": 156.7,
-      "pct_normal": 112.2,
-      "spi": 0.472,
+      "period_normal_mm": 157.0,
+      "pct_normal": 112.0,
+      "spi": 0.466,
+      "spi_category": "NN",
+      "spi_category_name": "Near Normal",
+      "imd_category": "N"
+    },
+    {
+      "subdivision": "J & K AND LADAKH",
+      "period_actual_mm": 81.6,
+      "period_normal_mm": 72.6,
+      "pct_normal": 112.4,
+      "spi": 0.478,
       "spi_category": "NN",
       "spi_category_name": "Near Normal",
       "imd_category": "N"
@@ -331,9 +331,9 @@
     {
       "subdivision": "JHARKHAND",
       "period_actual_mm": 101.0,
-      "period_normal_mm": 82.9,
-      "pct_normal": 121.8,
-      "spi": 0.743,
+      "period_normal_mm": 83.0,
+      "pct_normal": 121.7,
+      "spi": 0.739,
       "spi_category": "W0",
       "spi_category_name": "Abnormally Wet",
       "imd_category": "E"
@@ -341,9 +341,9 @@
     {
       "subdivision": "UTTARAKHAND",
       "period_actual_mm": 50.5,
-      "period_normal_mm": 38.0,
-      "pct_normal": 132.9,
-      "spi": 1.037,
+      "period_normal_mm": 38.4,
+      "pct_normal": 131.5,
+      "spi": 1.001,
       "spi_category": "W1",
       "spi_category_name": "Moderately Wet",
       "imd_category": "E"
@@ -351,9 +351,9 @@
     {
       "subdivision": "ODISHA",
       "period_actual_mm": 195.2,
-      "period_normal_mm": 134.8,
-      "pct_normal": 144.8,
-      "spi": 1.336,
+      "period_normal_mm": 135.1,
+      "pct_normal": 144.5,
+      "spi": 1.329,
       "spi_category": "W2",
       "spi_category_name": "Severely Wet",
       "imd_category": "E"

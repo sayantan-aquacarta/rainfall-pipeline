@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "TINSUKIA",
-  "row_count": 250,
+  "row_count": 251,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4502,6 +4502,24 @@
       "period_departure_pct": -6.0,
       "period_category": "N",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "TINSUKIA",
+      "day_actual_mm": 5.2,
+      "day_normal_mm": 0.3,
+      "day_departure_pct": 1633.0,
+      "day_category": "LE",
+      "period_actual_mm": 144.1,
+      "period_normal_mm": 148.8,
+      "period_departure_pct": -3.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": "MEGHALAYA",
   "district": "WEST JAINTIA HILLS",
-  "row_count": 253,
+  "row_count": 254,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4556,6 +4556,24 @@
       "period_departure_pct": -80.0,
       "period_category": "LD",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "MEGHALAYA",
+      "district": "WEST JAINTIA HILLS",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 138.6,
+      "period_normal_mm": 676.5,
+      "period_departure_pct": -80.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }

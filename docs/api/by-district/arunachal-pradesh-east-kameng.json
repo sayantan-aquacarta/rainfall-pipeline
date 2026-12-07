@@ -1,7 +1,7 @@
 {
   "state": "ARUNACHAL PRADESH",
   "district": "EAST KAMENG",
-  "row_count": 205,
+  "row_count": 206,
   "rows": [
     {
       "date": "2026-04-15",
@@ -3692,6 +3692,24 @@
       "period_departure_pct": -66.0,
       "period_category": "LD",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ARUNACHAL PRADESH",
+      "state": "ARUNACHAL PRADESH",
+      "district": "EAST KAMENG",
+      "day_actual_mm": 8.8,
+      "day_normal_mm": 0.5,
+      "day_departure_pct": 1650.0,
+      "day_category": "LE",
+      "period_actual_mm": 69.3,
+      "period_normal_mm": 181.0,
+      "period_departure_pct": -62.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }

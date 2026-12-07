@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "BAKSA",
-  "row_count": 253,
+  "row_count": 254,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4556,6 +4556,24 @@
       "period_departure_pct": -39.0,
       "period_category": "D",
       "scraped_at": "2026-12-06T15:20:58"
+    },
+    {
+      "date": "2026-12-07",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-07",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "BAKSA",
+      "day_actual_mm": 0.8,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 8150.0,
+      "day_category": "LE",
+      "period_actual_mm": 76.5,
+      "period_normal_mm": 123.3,
+      "period_departure_pct": -38.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-07T18:40:13"
     }
   ]
 }
