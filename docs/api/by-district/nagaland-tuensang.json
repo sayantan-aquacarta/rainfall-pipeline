@@ -1,7 +1,7 @@
 {
   "state": "NAGALAND",
   "district": "TUENSANG",
-  "row_count": 61,
+  "row_count": 62,
   "rows": [
     {
       "date": "2026-06-12",
@@ -1100,6 +1100,24 @@
       "period_departure_pct": -87.0,
       "period_category": "LD",
       "scraped_at": "2026-12-07T18:40:13"
+    },
+    {
+      "date": "2026-12-08",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-08",
+      "level": "district",
+      "subdivision": "NMMT",
+      "state": "NAGALAND",
+      "district": "TUENSANG",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 17.4,
+      "period_normal_mm": 137.2,
+      "period_departure_pct": -87.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-08T17:47:27"
     }
   ]
 }

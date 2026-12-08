@@ -1,7 +1,7 @@
 {
   "state": "ARUNACHAL PRADESH",
   "district": "ANJAW",
-  "row_count": 204,
+  "row_count": 205,
   "rows": [
     {
       "date": "2026-04-17",
@@ -3674,6 +3674,24 @@
       "period_departure_pct": -68.0,
       "period_category": "LD",
       "scraped_at": "2026-12-07T18:40:13"
+    },
+    {
+      "date": "2026-12-08",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-08",
+      "level": "district",
+      "subdivision": "ARUNACHAL PRADESH",
+      "state": "ARUNACHAL PRADESH",
+      "district": "ANJAW",
+      "day_actual_mm": 3.7,
+      "day_normal_mm": 0.4,
+      "day_departure_pct": 825.0,
+      "day_category": "LE",
+      "period_actual_mm": 72.9,
+      "period_normal_mm": 218.5,
+      "period_departure_pct": -67.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-08T17:47:27"
     }
   ]
 }
