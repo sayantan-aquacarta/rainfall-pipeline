@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "WEST KARBI ANGLONG",
-  "row_count": 241,
+  "row_count": 242,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4340,6 +4340,24 @@
       "period_departure_pct": -46.0,
       "period_category": "D",
       "scraped_at": "2026-12-07T18:40:13"
+    },
+    {
+      "date": "2026-12-09",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-09",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "WEST KARBI ANGLONG",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 55.4,
+      "period_normal_mm": 102.0,
+      "period_departure_pct": -46.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-09T20:06:46"
     }
   ]
 }

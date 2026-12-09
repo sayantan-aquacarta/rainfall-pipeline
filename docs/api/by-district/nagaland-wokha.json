@@ -1,7 +1,7 @@
 {
   "state": "NAGALAND",
   "district": "WOKHA",
-  "row_count": 256,
+  "row_count": 257,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4610,6 +4610,24 @@
       "period_departure_pct": -46.0,
       "period_category": "D",
       "scraped_at": "2026-12-08T17:47:27"
+    },
+    {
+      "date": "2026-12-09",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-09",
+      "level": "district",
+      "subdivision": "NMMT",
+      "state": "NAGALAND",
+      "district": "WOKHA",
+      "day_actual_mm": 1.6,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": 1533.0,
+      "day_category": "LE",
+      "period_actual_mm": 87.0,
+      "period_normal_mm": 157.9,
+      "period_departure_pct": -45.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-09T20:06:46"
     }
   ]
 }
