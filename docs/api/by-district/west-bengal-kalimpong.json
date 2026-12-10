@@ -1,7 +1,7 @@
 {
   "state": "WEST BENGAL",
   "district": "KALIMPONG",
-  "row_count": 257,
+  "row_count": 258,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4628,6 +4628,24 @@
       "period_departure_pct": -47.0,
       "period_category": "D",
       "scraped_at": "2026-12-09T20:06:46"
+    },
+    {
+      "date": "2026-12-10",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-10",
+      "level": "district",
+      "subdivision": "SHWB & SIKKIM",
+      "state": "WEST BENGAL",
+      "district": "KALIMPONG",
+      "day_actual_mm": 0.3,
+      "day_normal_mm": 0.2,
+      "day_departure_pct": 25.0,
+      "day_category": "E",
+      "period_actual_mm": 84.9,
+      "period_normal_mm": 159.1,
+      "period_departure_pct": -47.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-10T22:04:13"
     }
   ]
 }

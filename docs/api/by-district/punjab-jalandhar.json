@@ -1,7 +1,7 @@
 {
   "state": "PUNJAB",
   "district": "JALANDHAR",
-  "row_count": 211,
+  "row_count": 212,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3800,6 +3800,24 @@
       "period_departure_pct": 25.0,
       "period_category": "E",
       "scraped_at": "2026-12-09T20:06:46"
+    },
+    {
+      "date": "2026-12-10",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-10",
+      "level": "district",
+      "subdivision": "PUNJAB",
+      "state": "PUNJAB",
+      "district": "JALANDHAR",
+      "day_actual_mm": 1.4,
+      "day_normal_mm": 0.3,
+      "day_departure_pct": 367.0,
+      "day_category": "LE",
+      "period_actual_mm": 19.4,
+      "period_normal_mm": 14.5,
+      "period_departure_pct": 32.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-10T22:04:13"
     }
   ]
 }

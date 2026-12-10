@@ -1,6 +1,6 @@
 {
   "state": "CHANDIGARH (UT)",
-  "row_count": 217,
+  "row_count": 218,
   "districts": [
     "CHANDIGARH"
   ],
@@ -3910,6 +3910,24 @@
       "period_departure_pct": -18.0,
       "period_category": "N",
       "scraped_at": "2026-12-09T20:06:46"
+    },
+    {
+      "date": "2026-12-10",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-10",
+      "level": "district",
+      "subdivision": "HAR. CHD & DELHI",
+      "state": "CHANDIGARH (UT)",
+      "district": "CHANDIGARH",
+      "day_actual_mm": 7.6,
+      "day_normal_mm": 2.0,
+      "day_departure_pct": 279.0,
+      "day_category": "LE",
+      "period_actual_mm": 29.7,
+      "period_normal_mm": 28.7,
+      "period_departure_pct": 2.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-10T22:04:13"
     }
   ]
 }
