@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "KINNAUR",
-  "row_count": 213,
+  "row_count": 214,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3836,6 +3836,24 @@
       "period_departure_pct": 11.0,
       "period_category": "N",
       "scraped_at": "2026-12-10T22:04:13"
+    },
+    {
+      "date": "2026-12-11",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-11",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "KINNAUR",
+      "day_actual_mm": 26.4,
+      "day_normal_mm": 0.8,
+      "day_departure_pct": 3205.0,
+      "day_category": "LE",
+      "period_actual_mm": 75.5,
+      "period_normal_mm": 44.8,
+      "period_departure_pct": 68.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-11T22:58:08"
     }
   ]
 }

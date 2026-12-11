@@ -1,7 +1,7 @@
 {
   "state": "PUNJAB",
   "district": "TARN TARAN",
-  "row_count": 212,
+  "row_count": 213,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3818,6 +3818,24 @@
       "period_departure_pct": 34.0,
       "period_category": "E",
       "scraped_at": "2026-12-10T22:04:13"
+    },
+    {
+      "date": "2026-12-11",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-11",
+      "level": "district",
+      "subdivision": "PUNJAB",
+      "state": "PUNJAB",
+      "district": "TARN TARAN",
+      "day_actual_mm": 5.7,
+      "day_normal_mm": 0.3,
+      "day_departure_pct": 1789.0,
+      "day_category": "LE",
+      "period_actual_mm": 20.5,
+      "period_normal_mm": 10.9,
+      "period_departure_pct": 80.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-11T22:58:08"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "JAMMU",
-  "row_count": 259,
+  "row_count": 260,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4664,6 +4664,24 @@
       "period_departure_pct": 138.0,
       "period_category": "LE",
       "scraped_at": "2026-12-10T22:04:13"
+    },
+    {
+      "date": "2026-12-11",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-11",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "JAMMU",
+      "day_actual_mm": 6.2,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": 6067.0,
+      "day_category": "LE",
+      "period_actual_mm": 135.5,
+      "period_normal_mm": 54.4,
+      "period_departure_pct": 149.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-11T22:58:08"
     }
   ]
 }

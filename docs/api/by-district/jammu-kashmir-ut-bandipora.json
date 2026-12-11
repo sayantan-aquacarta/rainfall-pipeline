@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "BANDIPORA",
-  "row_count": 219,
+  "row_count": 220,
   "rows": [
     {
       "date": "2026-06-01",
@@ -3944,6 +3944,24 @@
       "period_departure_pct": 39.0,
       "period_category": "E",
       "scraped_at": "2026-12-10T22:04:13"
+    },
+    {
+      "date": "2026-12-11",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-11",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "BANDIPORA",
+      "day_actual_mm": 14.5,
+      "day_normal_mm": 2.4,
+      "day_departure_pct": 504.0,
+      "day_category": "LE",
+      "period_actual_mm": 124.3,
+      "period_normal_mm": 81.5,
+      "period_departure_pct": 52.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-11T22:58:08"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "UDHAMPUR",
-  "row_count": 245,
+  "row_count": 246,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4412,6 +4412,24 @@
       "period_departure_pct": -5.0,
       "period_category": "N",
       "scraped_at": "2026-12-10T22:04:13"
+    },
+    {
+      "date": "2026-12-11",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-11",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "UDHAMPUR",
+      "day_actual_mm": 15.4,
+      "day_normal_mm": 0.6,
+      "day_departure_pct": 2467.0,
+      "day_category": "LE",
+      "period_actual_mm": 115.5,
+      "period_normal_mm": 106.2,
+      "period_departure_pct": 9.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-11T22:58:08"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": "PUNJAB",
   "district": "MUKTSAR",
-  "row_count": 211,
+  "row_count": 212,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3800,6 +3800,24 @@
       "period_departure_pct": 26.0,
       "period_category": "E",
       "scraped_at": "2026-12-10T22:04:13"
+    },
+    {
+      "date": "2026-12-11",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-11",
+      "level": "district",
+      "subdivision": "PUNJAB",
+      "state": "PUNJAB",
+      "district": "MUKTSAR",
+      "day_actual_mm": 1.2,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": 1140.0,
+      "day_category": "LE",
+      "period_actual_mm": 14.3,
+      "period_normal_mm": 10.1,
+      "period_departure_pct": 37.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-11T22:58:08"
     }
   ]
 }
