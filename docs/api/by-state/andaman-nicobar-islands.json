@@ -1,6 +1,6 @@
 {
   "state": "ANDAMAN & NICOBAR ISLANDS",
-  "row_count": 780,
+  "row_count": 783,
   "districts": [
     "NICOBAR",
     "NORTH & MIDDLE ANDAMAN",
@@ -14046,6 +14046,60 @@
       "period_departure_pct": -3.0,
       "period_category": "N",
       "scraped_at": "2026-12-11T22:58:08"
+    },
+    {
+      "date": "2026-12-12",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-12",
+      "level": "district",
+      "subdivision": "A & N ISLAND",
+      "state": "ANDAMAN & NICOBAR ISLANDS",
+      "district": "NICOBAR",
+      "day_actual_mm": 0.5,
+      "day_normal_mm": 11.2,
+      "day_departure_pct": -96.0,
+      "day_category": "LD",
+      "period_actual_mm": 596.7,
+      "period_normal_mm": 703.3,
+      "period_departure_pct": -15.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-12",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-12",
+      "level": "district",
+      "subdivision": "A & N ISLAND",
+      "state": "ANDAMAN & NICOBAR ISLANDS",
+      "district": "NORTH & MIDDLE ANDAMAN",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 3.7,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 670.1,
+      "period_normal_mm": 514.9,
+      "period_departure_pct": 30.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-12",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-12",
+      "level": "district",
+      "subdivision": "A & N ISLAND",
+      "state": "ANDAMAN & NICOBAR ISLANDS",
+      "district": "SOUTH ANDAMAN",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 7.4,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 598.4,
+      "period_normal_mm": 625.8,
+      "period_departure_pct": -4.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-12T21:42:52"
     }
   ]
 }

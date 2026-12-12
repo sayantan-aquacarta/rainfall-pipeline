@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "DODA",
-  "row_count": 257,
+  "row_count": 258,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4628,6 +4628,24 @@
       "period_departure_pct": -12.0,
       "period_category": "N",
       "scraped_at": "2026-12-11T22:58:08"
+    },
+    {
+      "date": "2026-12-12",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-12",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "DODA",
+      "day_actual_mm": 1.7,
+      "day_normal_mm": 5.1,
+      "day_departure_pct": -67.0,
+      "day_category": "LD",
+      "period_actual_mm": 78.0,
+      "period_normal_mm": 91.6,
+      "period_departure_pct": -15.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-12T21:42:52"
     }
   ]
 }

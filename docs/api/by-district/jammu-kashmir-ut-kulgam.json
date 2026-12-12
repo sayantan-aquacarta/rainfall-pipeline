@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "KULGAM",
-  "row_count": 260,
+  "row_count": 261,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4682,6 +4682,24 @@
       "period_departure_pct": -63.0,
       "period_category": "LD",
       "scraped_at": "2026-12-11T22:58:08"
+    },
+    {
+      "date": "2026-12-12",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-12",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "KULGAM",
+      "day_actual_mm": 0.5,
+      "day_normal_mm": 6.2,
+      "day_departure_pct": -92.0,
+      "day_category": "LD",
+      "period_actual_mm": 40.3,
+      "period_normal_mm": 114.7,
+      "period_departure_pct": -65.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-12T21:42:52"
     }
   ]
 }

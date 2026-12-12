@@ -1,7 +1,7 @@
 {
   "state": "JAMMU & KASHMIR(UT)",
   "district": "REASI",
-  "row_count": 260,
+  "row_count": 261,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4682,6 +4682,24 @@
       "period_departure_pct": 45.0,
       "period_category": "E",
       "scraped_at": "2026-12-11T22:58:08"
+    },
+    {
+      "date": "2026-12-12",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-12",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "JAMMU & KASHMIR(UT)",
+      "district": "REASI",
+      "day_actual_mm": 3.2,
+      "day_normal_mm": 5.2,
+      "day_departure_pct": -39.0,
+      "day_category": "D",
+      "period_actual_mm": 103.2,
+      "period_normal_mm": 74.1,
+      "period_departure_pct": 39.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-12T21:42:52"
     }
   ]
 }
