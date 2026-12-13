@@ -1,7 +1,7 @@
 {
   "state": "HARYANA",
   "district": "GURGAON",
-  "row_count": 259,
+  "row_count": 260,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4664,6 +4664,24 @@
       "period_departure_pct": 341.0,
       "period_category": "LE",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "HAR. CHD & DELHI",
+      "state": "HARYANA",
+      "district": "GURGAON",
+      "day_actual_mm": 0.1,
+      "day_normal_mm": 0.5,
+      "day_departure_pct": -88.0,
+      "day_category": "LD",
+      "period_actual_mm": 69.1,
+      "period_normal_mm": 15.9,
+      "period_departure_pct": 328.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

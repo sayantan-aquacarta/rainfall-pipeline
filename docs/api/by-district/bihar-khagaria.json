@@ -1,7 +1,7 @@
 {
   "state": "BIHAR",
   "district": "KHAGARIA",
-  "row_count": 215,
+  "row_count": 216,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3872,6 +3872,24 @@
       "period_departure_pct": -21.0,
       "period_category": "D",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "BIHAR",
+      "state": "BIHAR",
+      "district": "KHAGARIA",
+      "day_actual_mm": 0.9,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 8400.0,
+      "day_category": "LE",
+      "period_actual_mm": 57.4,
+      "period_normal_mm": 70.9,
+      "period_departure_pct": -19.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

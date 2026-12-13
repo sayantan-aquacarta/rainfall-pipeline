@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "SIRMAUR",
-  "row_count": 214,
+  "row_count": 215,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3854,6 +3854,24 @@
       "period_departure_pct": 22.0,
       "period_category": "E",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "SIRMAUR",
+      "day_actual_mm": 0.4,
+      "day_normal_mm": 0.9,
+      "day_departure_pct": -60.0,
+      "day_category": "LD",
+      "period_actual_mm": 50.5,
+      "period_normal_mm": 42.0,
+      "period_departure_pct": 20.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

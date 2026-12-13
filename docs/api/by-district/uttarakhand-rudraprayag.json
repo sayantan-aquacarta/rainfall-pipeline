@@ -1,7 +1,7 @@
 {
   "state": "UTTARAKHAND",
   "district": "RUDRAPRAYAG",
-  "row_count": 214,
+  "row_count": 215,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3854,6 +3854,24 @@
       "period_departure_pct": 173.0,
       "period_category": "LE",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "UTTARAKHAND",
+      "state": "UTTARAKHAND",
+      "district": "RUDRAPRAYAG",
+      "day_actual_mm": 4.8,
+      "day_normal_mm": 1.8,
+      "day_departure_pct": 164.0,
+      "day_category": "LE",
+      "period_actual_mm": 89.8,
+      "period_normal_mm": 32.7,
+      "period_departure_pct": 172.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

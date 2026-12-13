@@ -1,7 +1,7 @@
 {
   "state": "MEGHALAYA",
   "district": "SOUTH WEST KHASI HILLS",
-  "row_count": 254,
+  "row_count": 255,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4574,6 +4574,24 @@
       "period_departure_pct": -43.0,
       "period_category": "D",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "MEGHALAYA",
+      "district": "SOUTH WEST KHASI HILLS",
+      "day_actual_mm": 1.9,
+      "day_normal_mm": 0.1,
+      "day_departure_pct": 1800.0,
+      "day_category": "LE",
+      "period_actual_mm": 99.9,
+      "period_normal_mm": 171.3,
+      "period_departure_pct": -42.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

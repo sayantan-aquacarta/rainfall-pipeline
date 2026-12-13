@@ -1,7 +1,7 @@
 {
   "state": "UTTARAKHAND",
   "district": "ALMORA",
-  "row_count": 215,
+  "row_count": 216,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3872,6 +3872,24 @@
       "period_departure_pct": -2.0,
       "period_category": "N",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "UTTARAKHAND",
+      "state": "UTTARAKHAND",
+      "district": "ALMORA",
+      "day_actual_mm": 13.2,
+      "day_normal_mm": 0.8,
+      "day_departure_pct": 1545.0,
+      "day_category": "LE",
+      "period_actual_mm": 41.4,
+      "period_normal_mm": 29.4,
+      "period_departure_pct": 39.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": "PUNJAB",
   "district": "PATIALA",
-  "row_count": 215,
+  "row_count": 216,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3872,6 +3872,24 @@
       "period_departure_pct": 206.0,
       "period_category": "LE",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "PUNJAB",
+      "state": "PUNJAB",
+      "district": "PATIALA",
+      "day_actual_mm": 0.2,
+      "day_normal_mm": 0.5,
+      "day_departure_pct": -67.0,
+      "day_category": "LD",
+      "period_actual_mm": 54.0,
+      "period_normal_mm": 17.8,
+      "period_departure_pct": 199.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }

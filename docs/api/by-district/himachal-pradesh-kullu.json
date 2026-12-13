@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "KULLU",
-  "row_count": 214,
+  "row_count": 215,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3854,6 +3854,24 @@
       "period_departure_pct": 95.0,
       "period_category": "LE",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-13",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-13",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "KULLU",
+      "day_actual_mm": 0.3,
+      "day_normal_mm": 2.6,
+      "day_departure_pct": -87.0,
+      "day_category": "LD",
+      "period_actual_mm": 122.5,
+      "period_normal_mm": 65.2,
+      "period_departure_pct": 88.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-13T21:00:01"
     }
   ]
 }
