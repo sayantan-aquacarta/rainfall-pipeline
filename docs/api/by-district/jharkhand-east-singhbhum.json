@@ -1,7 +1,7 @@
 {
   "state": "JHARKHAND",
   "district": "EAST SINGHBHUM",
-  "row_count": 176,
+  "row_count": 177,
   "rows": [
     {
       "date": "2026-06-01",
@@ -3170,6 +3170,24 @@
       "period_departure_pct": 112.0,
       "period_category": "LE",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "JHARKHAND",
+      "state": "JHARKHAND",
+      "district": "EAST SINGHBHUM",
+      "day_actual_mm": 1.7,
+      "day_normal_mm": 0.3,
+      "day_departure_pct": 470.0,
+      "day_category": "LE",
+      "period_actual_mm": 193.6,
+      "period_normal_mm": 90.6,
+      "period_departure_pct": 113.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

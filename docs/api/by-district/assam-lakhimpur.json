@@ -1,7 +1,7 @@
 {
   "state": "ASSAM",
   "district": "LAKHIMPUR",
-  "row_count": 261,
+  "row_count": 262,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4700,6 +4700,24 @@
       "period_departure_pct": -14.0,
       "period_category": "N",
       "scraped_at": "2026-12-12T21:42:52"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "ASSAM",
+      "district": "LAKHIMPUR",
+      "day_actual_mm": 2.4,
+      "day_normal_mm": 0.6,
+      "day_departure_pct": 300.0,
+      "day_category": "LE",
+      "period_actual_mm": 131.0,
+      "period_normal_mm": 151.3,
+      "period_departure_pct": -13.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

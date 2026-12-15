@@ -1,7 +1,7 @@
 {
   "state": "ARUNACHAL PRADESH",
   "district": "UPPER SUBANSIRI",
-  "row_count": 212,
+  "row_count": 213,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3818,6 +3818,24 @@
       "period_departure_pct": -55.0,
       "period_category": "D",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "ARUNACHAL PRADESH",
+      "state": "ARUNACHAL PRADESH",
+      "district": "UPPER SUBANSIRI",
+      "day_actual_mm": 0.5,
+      "day_normal_mm": 1.0,
+      "day_departure_pct": -50.0,
+      "day_category": "D",
+      "period_actual_mm": 67.5,
+      "period_normal_mm": 150.2,
+      "period_departure_pct": -55.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

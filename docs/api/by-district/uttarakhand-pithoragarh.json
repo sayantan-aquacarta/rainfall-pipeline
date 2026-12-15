@@ -1,7 +1,7 @@
 {
   "state": "UTTARAKHAND",
   "district": "PITHORAGARH",
-  "row_count": 216,
+  "row_count": 217,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3890,6 +3890,24 @@
       "period_departure_pct": 55.0,
       "period_category": "E",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "UTTARAKHAND",
+      "state": "UTTARAKHAND",
+      "district": "PITHORAGARH",
+      "day_actual_mm": 1.4,
+      "day_normal_mm": 2.4,
+      "day_departure_pct": -41.0,
+      "day_category": "D",
+      "period_actual_mm": 97.4,
+      "period_normal_mm": 64.4,
+      "period_departure_pct": 51.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

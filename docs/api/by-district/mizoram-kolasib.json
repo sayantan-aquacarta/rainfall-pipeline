@@ -1,7 +1,7 @@
 {
   "state": "MIZORAM",
   "district": "KOLASIB",
-  "row_count": 254,
+  "row_count": 255,
   "rows": [
     {
       "date": "2026-04-15",
@@ -4574,6 +4574,24 @@
       "period_departure_pct": -23.0,
       "period_category": "D",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "NMMT",
+      "state": "MIZORAM",
+      "district": "KOLASIB",
+      "day_actual_mm": 7.8,
+      "day_normal_mm": 0.7,
+      "day_departure_pct": 1007.0,
+      "day_category": "LE",
+      "period_actual_mm": 190.5,
+      "period_normal_mm": 237.6,
+      "period_departure_pct": -20.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

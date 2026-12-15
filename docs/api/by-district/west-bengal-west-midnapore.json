@@ -1,7 +1,7 @@
 {
   "state": "WEST BENGAL",
   "district": "WEST MIDNAPORE",
-  "row_count": 216,
+  "row_count": 217,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3890,6 +3890,24 @@
       "period_departure_pct": 66.0,
       "period_category": "LE",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "GANGETIC WEST BENGAL",
+      "state": "WEST BENGAL",
+      "district": "WEST MIDNAPORE",
+      "day_actual_mm": 13.1,
+      "day_normal_mm": 0.2,
+      "day_departure_pct": 6450.0,
+      "day_category": "LE",
+      "period_actual_mm": 268.2,
+      "period_normal_mm": 154.2,
+      "period_departure_pct": 74.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

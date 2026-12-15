@@ -1,7 +1,7 @@
 {
   "state": "MEGHALAYA",
   "district": "SOUTH WEST GARO HILLS",
-  "row_count": 228,
+  "row_count": 229,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4106,6 +4106,24 @@
       "period_departure_pct": -90.0,
       "period_category": "LD",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "ASSAM & MEGHALAYA",
+      "state": "MEGHALAYA",
+      "district": "SOUTH WEST GARO HILLS",
+      "day_actual_mm": 0.1,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 400.0,
+      "day_category": "LE",
+      "period_actual_mm": 17.4,
+      "period_normal_mm": 171.3,
+      "period_departure_pct": -90.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }

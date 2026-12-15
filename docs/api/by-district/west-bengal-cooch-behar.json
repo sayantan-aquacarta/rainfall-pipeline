@@ -1,7 +1,7 @@
 {
   "state": "WEST BENGAL",
   "district": "COOCH BEHAR",
-  "row_count": 261,
+  "row_count": 262,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4700,6 +4700,24 @@
       "period_departure_pct": -78.0,
       "period_category": "LD",
       "scraped_at": "2026-12-13T21:00:01"
+    },
+    {
+      "date": "2026-12-14",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-14",
+      "level": "district",
+      "subdivision": "SHWB & SIKKIM",
+      "state": "WEST BENGAL",
+      "district": "COOCH BEHAR",
+      "day_actual_mm": 0.2,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 1900.0,
+      "day_category": "LE",
+      "period_actual_mm": 37.9,
+      "period_normal_mm": 172.1,
+      "period_departure_pct": -78.0,
+      "period_category": "LD",
+      "scraped_at": "2026-12-15T00:48:24"
     }
   ]
 }
