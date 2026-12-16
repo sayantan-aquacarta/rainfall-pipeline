@@ -1,7 +1,7 @@
 {
   "state": "MANIPUR",
   "district": "UKHRUL",
-  "row_count": 262,
+  "row_count": 263,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4718,6 +4718,24 @@
       "period_departure_pct": -23.0,
       "period_category": "D",
       "scraped_at": "2026-12-15T00:48:24"
+    },
+    {
+      "date": "2026-12-15",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-15",
+      "level": "district",
+      "subdivision": "NMMT",
+      "state": "MANIPUR",
+      "district": "UKHRUL",
+      "day_actual_mm": 0.3,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 2900.0,
+      "day_category": "LE",
+      "period_actual_mm": 151.3,
+      "period_normal_mm": 196.8,
+      "period_departure_pct": -23.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-16T01:59:04"
     }
   ]
 }

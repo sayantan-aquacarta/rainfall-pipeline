@@ -1,7 +1,7 @@
 {
   "state": "ODISHA",
   "district": "GANJAM",
-  "row_count": 217,
+  "row_count": 218,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3908,6 +3908,24 @@
       "period_departure_pct": 133.0,
       "period_category": "LE",
       "scraped_at": "2026-12-15T00:48:24"
+    },
+    {
+      "date": "2026-12-15",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-15",
+      "level": "district",
+      "subdivision": "ODISHA",
+      "state": "ODISHA",
+      "district": "GANJAM",
+      "day_actual_mm": 0.5,
+      "day_normal_mm": 0.8,
+      "day_departure_pct": -38.0,
+      "day_category": "D",
+      "period_actual_mm": 571.1,
+      "period_normal_mm": 245.7,
+      "period_departure_pct": 132.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-16T01:59:04"
     }
   ]
 }
