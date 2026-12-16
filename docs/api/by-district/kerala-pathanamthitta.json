@@ -1,7 +1,7 @@
 {
   "state": "KERALA",
   "district": "PATHANAMTHITTA",
-  "row_count": 263,
+  "row_count": 264,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4736,6 +4736,24 @@
       "period_departure_pct": -20.0,
       "period_category": "D",
       "scraped_at": "2026-12-16T01:59:04"
+    },
+    {
+      "date": "2026-12-16",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-16",
+      "level": "district",
+      "subdivision": "KERALA & MAHE",
+      "state": "KERALA",
+      "district": "PATHANAMTHITTA",
+      "day_actual_mm": 0.3,
+      "day_normal_mm": 1.7,
+      "day_departure_pct": -82.0,
+      "day_category": "LD",
+      "period_actual_mm": 492.8,
+      "period_normal_mm": 615.3,
+      "period_departure_pct": -20.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-16T16:47:51"
     }
   ]
 }

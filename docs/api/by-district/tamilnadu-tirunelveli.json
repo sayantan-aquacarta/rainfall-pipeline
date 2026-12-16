@@ -1,7 +1,7 @@
 {
   "state": "TAMILNADU",
   "district": "TIRUNELVELI",
-  "row_count": 264,
+  "row_count": 265,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4754,6 +4754,24 @@
       "period_departure_pct": 13.0,
       "period_category": "N",
       "scraped_at": "2026-12-16T01:59:04"
+    },
+    {
+      "date": "2026-12-16",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-16",
+      "level": "district",
+      "subdivision": "TAMIL. PUDU.& KARAIKAL",
+      "state": "TAMILNADU",
+      "district": "TIRUNELVELI",
+      "day_actual_mm": 24.5,
+      "day_normal_mm": 3.0,
+      "day_departure_pct": 716.0,
+      "day_category": "LE",
+      "period_actual_mm": 549.8,
+      "period_normal_mm": 467.2,
+      "period_departure_pct": 18.0,
+      "period_category": "N",
+      "scraped_at": "2026-12-16T16:47:51"
     }
   ]
 }

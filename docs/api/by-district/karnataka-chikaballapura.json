@@ -1,7 +1,7 @@
 {
   "state": "KARNATAKA",
   "district": "CHIKABALLAPURA",
-  "row_count": 260,
+  "row_count": 261,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4682,6 +4682,24 @@
       "period_departure_pct": -38.0,
       "period_category": "D",
       "scraped_at": "2026-12-16T01:59:04"
+    },
+    {
+      "date": "2026-12-16",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-16",
+      "level": "district",
+      "subdivision": "S. I. KARNATAKA",
+      "state": "KARNATAKA",
+      "district": "CHIKABALLAPURA",
+      "day_actual_mm": 0.0,
+      "day_normal_mm": 0.4,
+      "day_departure_pct": -100.0,
+      "day_category": "NR",
+      "period_actual_mm": 124.8,
+      "period_normal_mm": 200.3,
+      "period_departure_pct": -38.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-16T16:47:51"
     }
   ]
 }
