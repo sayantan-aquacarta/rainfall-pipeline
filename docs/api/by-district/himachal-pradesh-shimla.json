@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "SHIMLA",
-  "row_count": 219,
+  "row_count": 220,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3944,6 +3944,24 @@
       "period_departure_pct": 102.0,
       "period_category": "LE",
       "scraped_at": "2026-12-16T16:47:51"
+    },
+    {
+      "date": "2026-12-17",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-17",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "SHIMLA",
+      "day_actual_mm": 0.4,
+      "day_normal_mm": 0.7,
+      "day_departure_pct": -48.0,
+      "day_category": "D",
+      "period_actual_mm": 97.4,
+      "period_normal_mm": 48.7,
+      "period_departure_pct": 100.0,
+      "period_category": "LE",
+      "scraped_at": "2026-12-17T12:32:28"
     }
   ]
 }

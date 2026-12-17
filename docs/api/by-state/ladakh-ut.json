@@ -1,6 +1,6 @@
 {
   "state": "LADAKH (UT)",
-  "row_count": 503,
+  "row_count": 504,
   "districts": [
     "KARGIL",
     "LADAKH (LEH)"
@@ -9059,6 +9059,24 @@
       "period_departure_pct": 41.0,
       "period_category": "E",
       "scraped_at": "2026-12-16T16:47:51"
+    },
+    {
+      "date": "2026-12-17",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-17",
+      "level": "district",
+      "subdivision": "J & K AND LADAKH",
+      "state": "LADAKH (UT)",
+      "district": "LADAKH (LEH)",
+      "day_actual_mm": 0.7,
+      "day_normal_mm": 0.0,
+      "day_departure_pct": 7233.0,
+      "day_category": "LE",
+      "period_actual_mm": 9.5,
+      "period_normal_mm": 5.7,
+      "period_departure_pct": 52.0,
+      "period_category": "E",
+      "scraped_at": "2026-12-17T12:32:28"
     }
   ]
 }

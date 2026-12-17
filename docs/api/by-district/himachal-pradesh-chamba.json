@@ -1,7 +1,7 @@
 {
   "state": "HIMACHAL PRADESH",
   "district": "CHAMBA",
-  "row_count": 218,
+  "row_count": 219,
   "rows": [
     {
       "date": "2026-04-13",
@@ -3926,6 +3926,24 @@
       "period_departure_pct": -28.0,
       "period_category": "D",
       "scraped_at": "2026-12-16T16:47:51"
+    },
+    {
+      "date": "2026-12-17",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-17",
+      "level": "district",
+      "subdivision": "HIMACHAL PRADESH",
+      "state": "HIMACHAL PRADESH",
+      "district": "CHAMBA",
+      "day_actual_mm": 2.1,
+      "day_normal_mm": 1.8,
+      "day_departure_pct": 15.0,
+      "day_category": "N",
+      "period_actual_mm": 65.7,
+      "period_normal_mm": 90.2,
+      "period_departure_pct": -27.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-17T12:32:28"
     }
   ]
 }

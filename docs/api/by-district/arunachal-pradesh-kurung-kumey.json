@@ -1,7 +1,7 @@
 {
   "state": "ARUNACHAL PRADESH",
   "district": "KURUNG KUMEY",
-  "row_count": 168,
+  "row_count": 169,
   "rows": [
     {
       "date": "2026-06-10",
@@ -3026,6 +3026,24 @@
       "period_departure_pct": -49.0,
       "period_category": "D",
       "scraped_at": "2026-12-16T16:47:51"
+    },
+    {
+      "date": "2026-12-17",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-17",
+      "level": "district",
+      "subdivision": "ARUNACHAL PRADESH",
+      "state": "ARUNACHAL PRADESH",
+      "district": "KURUNG KUMEY",
+      "day_actual_mm": 0.5,
+      "day_normal_mm": 2.3,
+      "day_departure_pct": -78.0,
+      "day_category": "LD",
+      "period_actual_mm": 101.8,
+      "period_normal_mm": 199.9,
+      "period_departure_pct": -49.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-17T12:32:28"
     }
   ]
 }
