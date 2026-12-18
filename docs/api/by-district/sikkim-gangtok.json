@@ -1,7 +1,7 @@
 {
   "state": "SIKKIM",
   "district": "GANGTOK",
-  "row_count": 266,
+  "row_count": 267,
   "rows": [
     {
       "date": "2026-04-13",
@@ -4790,6 +4790,24 @@
       "period_departure_pct": -53.0,
       "period_category": "D",
       "scraped_at": "2026-12-17T12:32:28"
+    },
+    {
+      "date": "2026-12-18",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-18",
+      "level": "district",
+      "subdivision": "SHWB & SIKKIM",
+      "state": "SIKKIM",
+      "district": "GANGTOK",
+      "day_actual_mm": 0.3,
+      "day_normal_mm": 0.2,
+      "day_departure_pct": 25.0,
+      "day_category": "E",
+      "period_actual_mm": 95.4,
+      "period_normal_mm": 204.4,
+      "period_departure_pct": -53.0,
+      "period_category": "D",
+      "scraped_at": "2026-12-18T12:07:20"
     }
   ]
 }
